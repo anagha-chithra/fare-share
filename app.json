@@ -4,6 +4,8 @@
     "slug": "fare-share",
     "version": "1.0.0",
     "userInterfaceStyle": "light",
-    "platforms": ["android", "ios"]
+    "platforms": ["android", "ios", "web"],
+    "web": { "bundler": "metro" },
+    "experiments": { "baseUrl": "/fare-share" }
   }
 }

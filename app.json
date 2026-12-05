@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Fare Share",
+    "slug": "fare-share",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "platforms": ["android", "ios"]
+  }
+}
